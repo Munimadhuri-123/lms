@@ -1,0 +1,108 @@
+/* Navbar Base Styles */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: transparent;
+    transition: all 0.3s ease;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.navbar.scrolled {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 15px 0;
+}
+
+/* Logo Styles */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+}
+
+.nav-logo-icon {
+    background: var(--primary);
+    padding: 8px;
+    border-radius: 8px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-logo-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+/* Desktop Menu */
+.desktop-menu {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--dark-light);
+    transition: color 0.2s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: var(--primary);
+}
+
+.nav-link.active {
+    color: var(--primary);
+}
+
+/* Mobile Toggle */
+.mobile-toggle {
+    background: transparent;
+    color: var(--dark);
+    display: none;
+    /* Default hidden, shown in media query */
+    padding: 4px;
+}
+
+/* Mobile Menu Base - Hidden by default to prevent desktop leak */
+.nav-links {
+    display: none;
+}
+
+/* Close Button in Mobile Menu */
+.mobile-menu-close {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.close-btn {
+    background: transparent;
+    padding: 10px;
+    color: var(--dark);
+    transition: color 0.2s;
+}
+
+.close-btn:hover {
+    color: var(--primary);
+}
+
+.mobile-nav-item {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 20px;
+    display: block;
+    transition: color 0.2s;
+}
+
+.mobile-nav-item:hover {
+    color: var(--primary);
+}
